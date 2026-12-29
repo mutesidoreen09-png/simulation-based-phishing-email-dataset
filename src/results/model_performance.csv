@@ -1,0 +1,2 @@
+Model,Dataset,Total_Samples,Training_Samples,Testing_Samples,Phishing_Samples,Legitimate_Samples,Precision,Recall,F1_Score,AUPRC
+Logistic Regression,generated_phishing_dataset_20260824165141.3.csv,10000,9181,1162,5909,4091,0.9444444444444444,0.09912536443148688,0.17941952506596306,0.7784489297709968
